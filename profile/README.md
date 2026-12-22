@@ -1,13 +1,15 @@
+# ADADP AI
+
+We build open-source developer tools for working with AI.
+
 ## <img src="https://raw.githubusercontent.com/adadp/.github/main/profile/freehand-dg.svg" alt="" width="42"> Freehand DG for Windows
 
-Run FreeHand natively on Windows x64, with English and Hebrew interfaces. Review a code change with Delivery Guard before you give an agent access to your project.
+**Featuring Delivery Guard by ADADP**
 
-[English website](https://freehand.adadp.com/) · [אתר בעברית](https://freehand.adadp.com/he/) · [Latest release](https://github.com/adadp/freehand-windows/releases/latest) · [Source code](https://github.com/adadp/freehand-windows) · [Get help](https://github.com/adadp/freehand-windows/issues)
+Run Microsoft FreeHand on Windows x64 without WSL. Freehand DG supports English and Hebrew (RTL) in a native Windows build.
 
-[English manual](https://github.com/adadp/freehand-windows/blob/main/docs/FREEHAND-MANUAL.md) · [מדריך בעברית](https://github.com/adadp/freehand-windows/blob/main/docs/FREEHAND-MANUAL.he.md)
+**Get a second opinion on a diff without giving the reviewer a shell.** Delivery Guard is off by default. Choose Review to send only the text you supply, with no tools or subagents.
 
-<p dir="rtl">עם Freehand DG אפשר לעבוד בעברית ובאנגלית ישירות ב־Windows. בעזרת Delivery Guard תוכלו לקבל חוות דעת נוספת על שינויים בקוד בלי לתת לסוקר גישה למסוף.</p>
+ADADP AI independently maintains this community build. ADADP is not affiliated with Microsoft. Microsoft does not sponsor or endorse this edition.
 
----
-
-Freehand DG is a Windows edition of Microsoft’s FreeHand project, independently maintained by ADADP AI LTD. ADADP is not affiliated with Microsoft. Microsoft does not sponsor or endorse this edition.
+[Website](https://freehand.adadp.com/) · [Latest release](https://github.com/adadp/freehand-dg/releases/latest) · [Source](https://github.com/adadp/freehand-dg) · [User manual](https://github.com/adadp/freehand-dg/blob/main/docs/FREEHAND-MANUAL.md) · [Issues](https://github.com/adadp/freehand-dg/issues)
