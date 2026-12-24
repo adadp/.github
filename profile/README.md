@@ -22,3 +22,5 @@ Run Microsoft FreeHand on Windows x64 without WSL. With Delivery Guard, you can 
 ---
 
 ADADP AI independently maintains this community build. Microsoft does not sponsor or endorse it. ADADP AI is not affiliated with Microsoft.
+
+<!-- Edit this profile in adadp/.github. GitHub Actions mirrors it to the member view. -->
